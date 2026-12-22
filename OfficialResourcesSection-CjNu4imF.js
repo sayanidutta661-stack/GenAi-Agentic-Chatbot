@@ -1,0 +1,21 @@
+import{c as r,j as e}from"./index-BX0D1xV6.js";import{T as a}from"./trophy-D9YAuSGb.js";import{E as o}from"./external-link-B-CCX9vc.js";/**
+ * @license lucide-react v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const l=r("ArrowUpRight",[["path",{d:"M7 7h10v10",key:"1tivn9"}],["path",{d:"M7 17 17 7",key:"1vkiza"}]]);/**
+ * @license lucide-react v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const n=r("ClipboardCheck",[["rect",{width:"8",height:"4",x:"8",y:"2",rx:"1",ry:"1",key:"tgr4d6"}],["path",{d:"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2",key:"116196"}],["path",{d:"m9 14 2 2 4-4",key:"df797q"}]]);/**
+ * @license lucide-react v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const c=r("Earth",[["path",{d:"M21.54 15H17a2 2 0 0 0-2 2v4.54",key:"1djwo0"}],["path",{d:"M7 3.34V5a3 3 0 0 0 3 3a2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17",key:"1tzkfa"}],["path",{d:"M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05",key:"14pb5j"}],["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]]);/**
+ * @license lucide-react v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const d=r("UsersRound",[["path",{d:"M18 21a8 8 0 0 0-16 0",key:"3ypg7q"}],["circle",{cx:"10",cy:"8",r:"5",key:"o932ke"}],["path",{d:"M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3",key:"10s06x"}]]),p=[{title:"UpToSkills Official Website",description:"Explore the official UpToSkills platform and opportunities.",action:"Open Website",href:"https://uptoskills.com",icon:c,color:"text-blue-300 bg-blue-500/10 border-blue-500/20"},{title:"Interns OS Official Portal",description:"Visit the official Interns OS portal.",action:"Open Website",href:"https://internops.uptoskills.com/",icon:d,color:"text-orange-300 bg-orange-500/10 border-orange-500/20"},{title:"Leagues Registration",description:"Register for UpToSkills leagues and competitions.",action:"Open Form",href:"https://forms.gle/HAtt99ujxEHPcW2V8",icon:a,color:"text-amber-300 bg-amber-500/10 border-amber-500/20"},{title:"AI Assessment",description:"Open the official AI assessment form.",action:"Open Form",href:"https://forms.gle/3F8YNCdVxeRc1AuF6",icon:n,color:"text-teal-300 bg-teal-500/10 border-teal-500/20"}],f=({variant:s="upskills"})=>e.jsxs("section",{"aria-labelledby":"official-resources-heading",className:`rounded-xl border p-4 ${s==="interns"?"border-[#30343a] bg-[#090909]":"border-gray-800 bg-gray-900/70"}`,children:[e.jsx("div",{className:"mb-3 flex flex-wrap items-end justify-between gap-2",children:e.jsxs("div",{children:[e.jsx("h2",{id:"official-resources-heading",className:"text-sm font-bold text-white",children:"Official UpToSkills Resources"}),e.jsx("p",{className:"mt-1 text-xs text-gray-400",children:"Direct links to UpToSkills portals and forms."})]})}),e.jsx("div",{className:"grid grid-cols-1 gap-2 sm:grid-cols-2 xl:grid-cols-4",children:p.map(t=>{const i=t.icon;return e.jsxs("a",{href:t.href,target:"_blank",rel:"noopener noreferrer",className:`group flex min-w-0 items-center gap-3 rounded-lg border p-3 transition-colors hover:border-white/20 ${s==="interns"?"border-[#30343a] bg-[#101010] hover:bg-[#171717]":"border-gray-800 bg-[#0d131f]/80 hover:bg-gray-800/80"}`,children:[e.jsx("span",{className:`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border ${t.color}`,children:e.jsx(i,{className:"h-4 w-4","aria-hidden":"true"})}),e.jsxs("span",{className:"min-w-0 flex-1",children:[e.jsx("span",{className:"block truncate text-xs font-semibold text-white",title:t.title,children:t.title}),e.jsx("span",{className:"mt-0.5 block line-clamp-1 text-[10px] text-gray-400",children:t.description}),e.jsxs("span",{className:"mt-1 inline-flex items-center gap-1 text-[10px] font-semibold text-teal-300",children:[t.action," ",e.jsx(o,{className:"h-3 w-3","aria-hidden":"true"})]})]}),e.jsx(l,{className:"h-3.5 w-3.5 shrink-0 text-gray-500 transition-colors group-hover:text-white","aria-hidden":"true"})]},t.href)})})]});export{f as O};
