@@ -1,0 +1,2 @@
+capture_id,platform,route_id,route,viewport,state,status,captured_at,captured_by,browser,browser_version,auth_context,redaction_applied,page_file,dom_file,styles_file,a11y_file,network_file,console_file,meta_file,checksum,notes
+EXAMPLE-PUB-001-1440-default,public,PUB-001,/,1440x900,default,PENDING,,,,,public,false,,,,,,,,,Folder prepared; no capture.

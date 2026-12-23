@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issue
+    url: https://github.com/kapildebbiswas97-creator/uptoskills-recreation/security/advisories/new
+    about: Report a vulnerability privately. Do not open a public issue with secrets or exploit details.
+  - name: Deployment and handover status
+    url: https://github.com/kapildebbiswas97-creator/uptoskills-recreation/blob/master/docs/HANDOVER.md
+    about: Read the current blockers and deployment state before reporting a deployment issue.

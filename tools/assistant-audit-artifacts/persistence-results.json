@@ -1,0 +1,505 @@
+{
+  "summary": {
+    "total": 62,
+    "PASS": 62,
+    "FAIL": 0
+  },
+  "results": [
+    {
+      "name": "Drag saves anchor",
+      "assistant": "Public",
+      "position": "middle-left",
+      "expected": "stored anchor equals panel center",
+      "actual": "{\"v\":2,\"x\":304,\"y\":480} vs {\"x\":304,\"y\":480,\"left\":89,\"top\":200,\"width\":430,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "10x close/reopen persistence",
+      "assistant": "Public",
+      "position": "middle-left",
+      "expected": "anchor and center unchanged",
+      "actual": "anchor={\"v\":2,\"x\":304,\"y\":480}, lastCenter={\"x\":304,\"y\":480,\"left\":89,\"top\":200,\"width\":430,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload persistence",
+      "assistant": "Public",
+      "position": "middle-left",
+      "expected": "saved anchor restored after reload",
+      "actual": "{\"v\":2,\"x\":304,\"y\":480}, center={\"x\":304,\"y\":480,\"left\":210,\"top\":457,\"width\":187,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Navigation persistence",
+      "assistant": "Public",
+      "position": "middle-left",
+      "expected": "saved anchor restored after navigation",
+      "actual": "{\"v\":2,\"x\":304,\"y\":480}, center={\"x\":304,\"y\":480,\"left\":210,\"top\":457,\"width\":187,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize persistence",
+      "assistant": "Public",
+      "position": "middle-left",
+      "expected": "anchor unchanged",
+      "actual": "{\"v\":2,\"x\":304,\"y\":480} -> {\"v\":2,\"x\":304,\"y\":480} -> {\"v\":2,\"x\":304,\"y\":480} (clampNeeded=false)",
+      "status": "PASS"
+    },
+    {
+      "name": "Drag saves anchor",
+      "assistant": "Public",
+      "position": "top-right",
+      "expected": "stored anchor equals panel center",
+      "actual": "{\"v\":2,\"x\":1143,\"y\":288} vs {\"x\":1143,\"y\":288,\"left\":928,\"top\":8,\"width\":430,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "10x close/reopen persistence",
+      "assistant": "Public",
+      "position": "top-right",
+      "expected": "anchor and center unchanged",
+      "actual": "anchor={\"v\":2,\"x\":1143,\"y\":288}, lastCenter={\"x\":1143,\"y\":288,\"left\":928,\"top\":8,\"width\":430,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload persistence",
+      "assistant": "Public",
+      "position": "top-right",
+      "expected": "saved anchor restored after reload",
+      "actual": "{\"v\":2,\"x\":1143,\"y\":288}, center={\"x\":1143,\"y\":288,\"left\":1049,\"top\":265,\"width\":187,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Navigation persistence",
+      "assistant": "Public",
+      "position": "top-right",
+      "expected": "saved anchor restored after navigation",
+      "actual": "{\"v\":2,\"x\":1143,\"y\":288}, center={\"x\":1143,\"y\":288,\"left\":1049,\"top\":265,\"width\":187,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize persistence",
+      "assistant": "Public",
+      "position": "top-right",
+      "expected": "anchor safely clamped; no further drift",
+      "actual": "{\"v\":2,\"x\":1143,\"y\":288} -> {\"v\":2,\"x\":906.484375,\"y\":288} -> {\"v\":2,\"x\":906.484375,\"y\":288} (clampNeeded=true)",
+      "status": "PASS"
+    },
+    {
+      "name": "Drag saves anchor",
+      "assistant": "Public",
+      "position": "bottom-left",
+      "expected": "stored anchor equals panel center",
+      "actual": "{\"v\":2,\"x\":223,\"y\":480} vs {\"x\":223,\"y\":480,\"left\":8,\"top\":200,\"width\":430,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "10x close/reopen persistence",
+      "assistant": "Public",
+      "position": "bottom-left",
+      "expected": "anchor and center unchanged",
+      "actual": "anchor={\"v\":2,\"x\":223,\"y\":480}, lastCenter={\"x\":223,\"y\":480,\"left\":8,\"top\":200,\"width\":430,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload persistence",
+      "assistant": "Public",
+      "position": "bottom-left",
+      "expected": "saved anchor restored after reload",
+      "actual": "{\"v\":2,\"x\":223,\"y\":480}, center={\"x\":223,\"y\":480,\"left\":129,\"top\":457,\"width\":187,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Navigation persistence",
+      "assistant": "Public",
+      "position": "bottom-left",
+      "expected": "saved anchor restored after navigation",
+      "actual": "{\"v\":2,\"x\":223,\"y\":480}, center={\"x\":223,\"y\":480,\"left\":129,\"top\":457,\"width\":187,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize persistence",
+      "assistant": "Public",
+      "position": "bottom-left",
+      "expected": "anchor unchanged",
+      "actual": "{\"v\":2,\"x\":223,\"y\":480} -> {\"v\":2,\"x\":223,\"y\":480} -> {\"v\":2,\"x\":223,\"y\":480} (clampNeeded=false)",
+      "status": "PASS"
+    },
+    {
+      "name": "Drag saves anchor",
+      "assistant": "Public",
+      "position": "bottom-right",
+      "expected": "stored anchor equals panel center",
+      "actual": "{\"v\":2,\"x\":1143,\"y\":480} vs {\"x\":1143,\"y\":480,\"left\":928,\"top\":200,\"width\":430,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "10x close/reopen persistence",
+      "assistant": "Public",
+      "position": "bottom-right",
+      "expected": "anchor and center unchanged",
+      "actual": "anchor={\"v\":2,\"x\":1143,\"y\":480}, lastCenter={\"x\":1143,\"y\":480,\"left\":928,\"top\":200,\"width\":430,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload persistence",
+      "assistant": "Public",
+      "position": "bottom-right",
+      "expected": "saved anchor restored after reload",
+      "actual": "{\"v\":2,\"x\":1143,\"y\":480}, center={\"x\":1143,\"y\":480,\"left\":1049,\"top\":457,\"width\":187,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Navigation persistence",
+      "assistant": "Public",
+      "position": "bottom-right",
+      "expected": "saved anchor restored after navigation",
+      "actual": "{\"v\":2,\"x\":1143,\"y\":480}, center={\"x\":1143,\"y\":480,\"left\":1049,\"top\":457,\"width\":187,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize persistence",
+      "assistant": "Public",
+      "position": "bottom-right",
+      "expected": "anchor safely clamped; no further drift",
+      "actual": "{\"v\":2,\"x\":1143,\"y\":480} -> {\"v\":2,\"x\":906.484375,\"y\":480} -> {\"v\":2,\"x\":906.484375,\"y\":480} (clampNeeded=true)",
+      "status": "PASS"
+    },
+    {
+      "name": "Drag saves anchor",
+      "assistant": "Public",
+      "position": "centre",
+      "expected": "stored anchor equals panel center",
+      "actual": "{\"v\":2,\"x\":867,\"y\":480} vs {\"x\":867,\"y\":480,\"left\":652,\"top\":200,\"width\":430,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "10x close/reopen persistence",
+      "assistant": "Public",
+      "position": "centre",
+      "expected": "anchor and center unchanged",
+      "actual": "anchor={\"v\":2,\"x\":867,\"y\":480}, lastCenter={\"x\":867,\"y\":480,\"left\":652,\"top\":200,\"width\":430,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload persistence",
+      "assistant": "Public",
+      "position": "centre",
+      "expected": "saved anchor restored after reload",
+      "actual": "{\"v\":2,\"x\":867,\"y\":480}, center={\"x\":867,\"y\":480,\"left\":773,\"top\":457,\"width\":187,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Navigation persistence",
+      "assistant": "Public",
+      "position": "centre",
+      "expected": "saved anchor restored after navigation",
+      "actual": "{\"v\":2,\"x\":867,\"y\":480}, center={\"x\":867,\"y\":480,\"left\":773,\"top\":457,\"width\":187,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize persistence",
+      "assistant": "Public",
+      "position": "centre",
+      "expected": "anchor unchanged",
+      "actual": "{\"v\":2,\"x\":867,\"y\":480} -> {\"v\":2,\"x\":867,\"y\":480} -> {\"v\":2,\"x\":867,\"y\":480} (clampNeeded=false)",
+      "status": "PASS"
+    },
+    {
+      "name": "Drag saves anchor",
+      "assistant": "Public",
+      "position": "intermediate",
+      "expected": "stored anchor equals panel center",
+      "actual": "{\"v\":2,\"x\":584,\"y\":480} vs {\"x\":584,\"y\":480,\"left\":369,\"top\":200,\"width\":430,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "10x close/reopen persistence",
+      "assistant": "Public",
+      "position": "intermediate",
+      "expected": "anchor and center unchanged",
+      "actual": "anchor={\"v\":2,\"x\":584,\"y\":480}, lastCenter={\"x\":584,\"y\":480,\"left\":369,\"top\":200,\"width\":430,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload persistence",
+      "assistant": "Public",
+      "position": "intermediate",
+      "expected": "saved anchor restored after reload",
+      "actual": "{\"v\":2,\"x\":584,\"y\":480}, center={\"x\":584,\"y\":480,\"left\":490,\"top\":457,\"width\":187,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Navigation persistence",
+      "assistant": "Public",
+      "position": "intermediate",
+      "expected": "saved anchor restored after navigation",
+      "actual": "{\"v\":2,\"x\":584,\"y\":480}, center={\"x\":584,\"y\":480,\"left\":490,\"top\":457,\"width\":187,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize persistence",
+      "assistant": "Public",
+      "position": "intermediate",
+      "expected": "anchor unchanged",
+      "actual": "{\"v\":2,\"x\":584,\"y\":480} -> {\"v\":2,\"x\":584,\"y\":480} -> {\"v\":2,\"x\":584,\"y\":480} (clampNeeded=false)",
+      "status": "PASS"
+    },
+    {
+      "name": "Storage isolation",
+      "assistant": "Public",
+      "position": "n/a",
+      "expected": "public anchor unchanged by intern drag",
+      "actual": "{\"v\":2,\"x\":584,\"y\":480} | {\"v\":2,\"x\":584,\"y\":480}",
+      "status": "PASS"
+    },
+    {
+      "name": "Drag saves anchor",
+      "assistant": "Interns OS",
+      "position": "middle-left",
+      "expected": "stored anchor equals panel center",
+      "actual": "{\"v\":2,\"x\":309,\"y\":480} vs {\"x\":309,\"y\":480,\"left\":89,\"top\":200,\"width\":440,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "10x close/reopen persistence",
+      "assistant": "Interns OS",
+      "position": "middle-left",
+      "expected": "anchor and center unchanged",
+      "actual": "anchor={\"v\":2,\"x\":309,\"y\":480}, lastCenter={\"x\":309,\"y\":480,\"left\":89,\"top\":200,\"width\":440,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload persistence",
+      "assistant": "Interns OS",
+      "position": "middle-left",
+      "expected": "saved anchor restored after reload",
+      "actual": "{\"v\":2,\"x\":309,\"y\":480}, center={\"x\":309,\"y\":480,\"left\":195,\"top\":457,\"width\":227,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Navigation persistence",
+      "assistant": "Interns OS",
+      "position": "middle-left",
+      "expected": "saved anchor restored after navigation",
+      "actual": "{\"v\":2,\"x\":309,\"y\":480}, center={\"x\":309,\"y\":480,\"left\":195,\"top\":457,\"width\":227,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize persistence",
+      "assistant": "Interns OS",
+      "position": "middle-left",
+      "expected": "anchor unchanged",
+      "actual": "{\"v\":2,\"x\":309,\"y\":480} -> {\"v\":2,\"x\":309,\"y\":480} -> {\"v\":2,\"x\":309,\"y\":480} (clampNeeded=false)",
+      "status": "PASS"
+    },
+    {
+      "name": "Drag saves anchor",
+      "assistant": "Interns OS",
+      "position": "top-right",
+      "expected": "stored anchor equals panel center",
+      "actual": "{\"v\":2,\"x\":1138,\"y\":288} vs {\"x\":1138,\"y\":288,\"left\":918,\"top\":8,\"width\":440,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "10x close/reopen persistence",
+      "assistant": "Interns OS",
+      "position": "top-right",
+      "expected": "anchor and center unchanged",
+      "actual": "anchor={\"v\":2,\"x\":1138,\"y\":288}, lastCenter={\"x\":1138,\"y\":288,\"left\":918,\"top\":8,\"width\":440,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload persistence",
+      "assistant": "Interns OS",
+      "position": "top-right",
+      "expected": "saved anchor restored after reload",
+      "actual": "{\"v\":2,\"x\":1138,\"y\":288}, center={\"x\":1138,\"y\":288,\"left\":1024,\"top\":265,\"width\":227,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Navigation persistence",
+      "assistant": "Interns OS",
+      "position": "top-right",
+      "expected": "saved anchor restored after navigation",
+      "actual": "{\"v\":2,\"x\":1138,\"y\":288}, center={\"x\":1138,\"y\":288,\"left\":1024,\"top\":265,\"width\":227,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize persistence",
+      "assistant": "Interns OS",
+      "position": "top-right",
+      "expected": "anchor safely clamped; no further drift",
+      "actual": "{\"v\":2,\"x\":1138,\"y\":288} -> {\"v\":2,\"x\":914.3828125,\"y\":288} -> {\"v\":2,\"x\":914.3828125,\"y\":288} (clampNeeded=true)",
+      "status": "PASS"
+    },
+    {
+      "name": "Drag saves anchor",
+      "assistant": "Interns OS",
+      "position": "bottom-left",
+      "expected": "stored anchor equals panel center",
+      "actual": "{\"v\":2,\"x\":228,\"y\":480} vs {\"x\":228,\"y\":480,\"left\":8,\"top\":200,\"width\":440,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "10x close/reopen persistence",
+      "assistant": "Interns OS",
+      "position": "bottom-left",
+      "expected": "anchor and center unchanged",
+      "actual": "anchor={\"v\":2,\"x\":228,\"y\":480}, lastCenter={\"x\":228,\"y\":480,\"left\":8,\"top\":200,\"width\":440,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload persistence",
+      "assistant": "Interns OS",
+      "position": "bottom-left",
+      "expected": "saved anchor restored after reload",
+      "actual": "{\"v\":2,\"x\":228,\"y\":480}, center={\"x\":228,\"y\":480,\"left\":114,\"top\":457,\"width\":227,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Navigation persistence",
+      "assistant": "Interns OS",
+      "position": "bottom-left",
+      "expected": "saved anchor restored after navigation",
+      "actual": "{\"v\":2,\"x\":228,\"y\":480}, center={\"x\":228,\"y\":480,\"left\":114,\"top\":457,\"width\":227,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize persistence",
+      "assistant": "Interns OS",
+      "position": "bottom-left",
+      "expected": "anchor unchanged",
+      "actual": "{\"v\":2,\"x\":228,\"y\":480} -> {\"v\":2,\"x\":228,\"y\":480} -> {\"v\":2,\"x\":228,\"y\":480} (clampNeeded=false)",
+      "status": "PASS"
+    },
+    {
+      "name": "Drag saves anchor",
+      "assistant": "Interns OS",
+      "position": "bottom-right",
+      "expected": "stored anchor equals panel center",
+      "actual": "{\"v\":2,\"x\":1138,\"y\":480} vs {\"x\":1138,\"y\":480,\"left\":918,\"top\":200,\"width\":440,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "10x close/reopen persistence",
+      "assistant": "Interns OS",
+      "position": "bottom-right",
+      "expected": "anchor and center unchanged",
+      "actual": "anchor={\"v\":2,\"x\":1138,\"y\":480}, lastCenter={\"x\":1138,\"y\":480,\"left\":918,\"top\":200,\"width\":440,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload persistence",
+      "assistant": "Interns OS",
+      "position": "bottom-right",
+      "expected": "saved anchor restored after reload",
+      "actual": "{\"v\":2,\"x\":1138,\"y\":480}, center={\"x\":1138,\"y\":480,\"left\":1024,\"top\":457,\"width\":227,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Navigation persistence",
+      "assistant": "Interns OS",
+      "position": "bottom-right",
+      "expected": "saved anchor restored after navigation",
+      "actual": "{\"v\":2,\"x\":1138,\"y\":480}, center={\"x\":1138,\"y\":480,\"left\":1024,\"top\":457,\"width\":227,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize persistence",
+      "assistant": "Interns OS",
+      "position": "bottom-right",
+      "expected": "anchor safely clamped; no further drift",
+      "actual": "{\"v\":2,\"x\":1138,\"y\":480} -> {\"v\":2,\"x\":914.3828125,\"y\":480} -> {\"v\":2,\"x\":914.3828125,\"y\":480} (clampNeeded=true)",
+      "status": "PASS"
+    },
+    {
+      "name": "Drag saves anchor",
+      "assistant": "Interns OS",
+      "position": "centre",
+      "expected": "stored anchor equals panel center",
+      "actual": "{\"v\":2,\"x\":872,\"y\":480} vs {\"x\":872,\"y\":480,\"left\":652,\"top\":200,\"width\":440,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "10x close/reopen persistence",
+      "assistant": "Interns OS",
+      "position": "centre",
+      "expected": "anchor and center unchanged",
+      "actual": "anchor={\"v\":2,\"x\":872,\"y\":480}, lastCenter={\"x\":872,\"y\":480,\"left\":652,\"top\":200,\"width\":440,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload persistence",
+      "assistant": "Interns OS",
+      "position": "centre",
+      "expected": "saved anchor restored after reload",
+      "actual": "{\"v\":2,\"x\":872,\"y\":480}, center={\"x\":872,\"y\":480,\"left\":758,\"top\":457,\"width\":227,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Navigation persistence",
+      "assistant": "Interns OS",
+      "position": "centre",
+      "expected": "saved anchor restored after navigation",
+      "actual": "{\"v\":2,\"x\":872,\"y\":480}, center={\"x\":872,\"y\":480,\"left\":758,\"top\":457,\"width\":227,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize persistence",
+      "assistant": "Interns OS",
+      "position": "centre",
+      "expected": "anchor unchanged",
+      "actual": "{\"v\":2,\"x\":872,\"y\":480} -> {\"v\":2,\"x\":872,\"y\":480} -> {\"v\":2,\"x\":872,\"y\":480} (clampNeeded=false)",
+      "status": "PASS"
+    },
+    {
+      "name": "Drag saves anchor",
+      "assistant": "Interns OS",
+      "position": "intermediate",
+      "expected": "stored anchor equals panel center",
+      "actual": "{\"v\":2,\"x\":589,\"y\":480} vs {\"x\":589,\"y\":480,\"left\":369,\"top\":200,\"width\":440,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "10x close/reopen persistence",
+      "assistant": "Interns OS",
+      "position": "intermediate",
+      "expected": "anchor and center unchanged",
+      "actual": "anchor={\"v\":2,\"x\":589,\"y\":480}, lastCenter={\"x\":589,\"y\":480,\"left\":369,\"top\":200,\"width\":440,\"height\":560}",
+      "status": "PASS"
+    },
+    {
+      "name": "Reload persistence",
+      "assistant": "Interns OS",
+      "position": "intermediate",
+      "expected": "saved anchor restored after reload",
+      "actual": "{\"v\":2,\"x\":589,\"y\":480}, center={\"x\":589,\"y\":480,\"left\":475,\"top\":457,\"width\":227,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Navigation persistence",
+      "assistant": "Interns OS",
+      "position": "intermediate",
+      "expected": "saved anchor restored after navigation",
+      "actual": "{\"v\":2,\"x\":589,\"y\":480}, center={\"x\":589,\"y\":480,\"left\":475,\"top\":457,\"width\":227,\"height\":46}",
+      "status": "PASS"
+    },
+    {
+      "name": "Resize persistence",
+      "assistant": "Interns OS",
+      "position": "intermediate",
+      "expected": "anchor unchanged",
+      "actual": "{\"v\":2,\"x\":589,\"y\":480} -> {\"v\":2,\"x\":589,\"y\":480} -> {\"v\":2,\"x\":589,\"y\":480} (clampNeeded=false)",
+      "status": "PASS"
+    },
+    {
+      "name": "Storage isolation",
+      "assistant": "Interns OS",
+      "position": "n/a",
+      "expected": "public anchor unchanged by intern drag",
+      "actual": "{\"v\":2,\"x\":584,\"y\":480} | {\"v\":2,\"x\":584,\"y\":480}",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Static frontend deployment: keep backend, evidence, and test-only material
+# out of the upload. The complete repository is preserved in Git and in the
+# handover backup.
+docs
+reference
+assets
+work
+tools
+src/test
+tsconfig.server.json
+.env.example
+*.md
+!README.md

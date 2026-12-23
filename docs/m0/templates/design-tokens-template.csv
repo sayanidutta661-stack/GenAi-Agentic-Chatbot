@@ -1,0 +1,11 @@
+token_id,platform,route,viewport,token_group,token_name,observed_value,unit,source_selector,evidence_file,confidence,status,notes
+COLOR-001,public,UNKNOWN,UNKNOWN,color,Canvas background,UNKNOWN,,UNKNOWN,UNKNOWN,UNKNOWN,OPEN,Do not guess
+TYPE-001,public,UNKNOWN,UNKNOWN,typography,Body font,UNKNOWN,,UNKNOWN,UNKNOWN,UNKNOWN,OPEN,Record computed style
+SPACE-001,public,UNKNOWN,UNKNOWN,spacing,Base unit,UNKNOWN,,UNKNOWN,UNKNOWN,UNKNOWN,OPEN,Measure bounding boxes
+CONTAINER-001,public,UNKNOWN,UNKNOWN,container,Page content max-width,UNKNOWN,,UNKNOWN,UNKNOWN,UNKNOWN,OPEN,
+RADIUS-001,public,UNKNOWN,UNKNOWN,radius,Medium radius,UNKNOWN,,UNKNOWN,UNKNOWN,UNKNOWN,OPEN,
+SHADOW-001,public,UNKNOWN,UNKNOWN,shadow,Card shadow,UNKNOWN,,UNKNOWN,UNKNOWN,UNKNOWN,OPEN,
+BTN-001,public,UNKNOWN,UNKNOWN,button,Primary button,UNKNOWN,,UNKNOWN,UNKNOWN,UNKNOWN,OPEN,Capture default/hover/focus/disabled
+NAV-001,public,UNKNOWN,UNKNOWN,navigation,Header,UNKNOWN,,UNKNOWN,UNKNOWN,UNKNOWN,OPEN,
+BP-001,public,UNKNOWN,UNKNOWN,breakpoint,Mobile breakpoint,UNKNOWN,,UNKNOWN,UNKNOWN,UNKNOWN,OPEN,
+MOTION-001,public,UNKNOWN,UNKNOWN,motion,Button hover transition,UNKNOWN,,UNKNOWN,UNKNOWN,UNKNOWN,OPEN,
