@@ -1,0 +1,1 @@
+import{d as t}from"./index-BX0D1xV6.js";const s={isAuthenticated:!1,role:"guest",name:"Guest Visitor",email:""};class a{getSession(){const e=t.getActiveSession();return e?{isAuthenticated:!0,role:e.role,name:e.name,email:e.email,avatar:e.avatar,internId:e.internId,userId:e.userId,xp:e.xp}:{...s}}logout(){t.logout()}}const r=new a;export{r as a};

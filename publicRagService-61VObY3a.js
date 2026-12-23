@@ -1,0 +1,1 @@
+import{k as c}from"./kdOrchestrator-BiX4d_CP.js";import"./index-BX0D1xV6.js";import"./react-vendor-IEX_5fjv.js";import"./mockData-Bktg4zti.js";import"./aiProvider-BU46S9au.js";class t{async queryAsync(r,e=[],i){return c.query(r,e,"public",i)}query(r,e=[]){return c.querySync(r,e,"public")}}const a=new t;export{t as PublicRagService,a as publicRagService};
