@@ -1,0 +1,6 @@
+asset_id,platform,route,viewport,asset_type,usage,source_url,local_filename,dimensions,format,file_size,alt_text,permission,status,checksum,notes
+AST-PUB-001,public,UNKNOWN,UNKNOWN,logo,Header,UNKNOWN,NOT CAPTURED,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,unknown,OPEN,,Do not invent
+AST-PUB-002,public,UNKNOWN,UNKNOWN,image,Hero,UNKNOWN,NOT CAPTURED,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,unknown,OPEN,,
+AST-PUB-003,public,UNKNOWN,UNKNOWN,icon,Navigation,UNKNOWN,NOT CAPTURED,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,unknown,OPEN,,
+AST-PUB-004,public,UNKNOWN,UNKNOWN,font,Body text,UNKNOWN,NOT CAPTURED,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,unknown,OPEN,,Record font license
+AST-IOS-001,internops,UNKNOWN,UNKNOWN,logo,Header,UNKNOWN,NOT CAPTURED,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,unknown,OPEN,,Authorized capture only

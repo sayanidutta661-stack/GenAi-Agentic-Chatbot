@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Homepage Desktop",
+    "refPath": "reference/public/_root/1440x900/viewport.png",
+    "recPath": "reference/recreation_captures/homepage-desktop-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 653768,
+    "recSizeBytes": 200579,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "Homepage Tablet",
+    "refPath": "reference/public/_root/768x1024/viewport.png",
+    "recPath": "reference/recreation_captures/homepage-tablet-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 352165,
+    "recSizeBytes": 190406,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "Homepage Mobile",
+    "refPath": "reference/public/_root/390x844/viewport.png",
+    "recPath": "reference/recreation_captures/homepage-mobile-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 109348,
+    "recSizeBytes": 112296,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "Internship Discovery Desktop",
+    "refPath": "reference/public/intern-with-uptoskills/1440x900/viewport.png",
+    "recPath": "reference/recreation_captures/internships-desktop-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 230459,
+    "recSizeBytes": 133174,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "JobDetail Desktop",
+    "refPath": "reference/public/_dynamic/jobdetail/job-id/1440x900/viewport.png",
+    "recPath": "reference/recreation_captures/jobdetail-desktop-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 176985,
+    "recSizeBytes": 160129,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "AI Interview Desktop",
+    "refPath": "reference/public/ai-interview/1440x900/viewport.png",
+    "recPath": "reference/recreation_captures/ai-interview-desktop-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 139387,
+    "recSizeBytes": 105164,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "JobFlow Desktop",
+    "refPath": "reference/public/jobflow/1440x900/viewport.png",
+    "recPath": "reference/recreation_captures/jobflow-desktop-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 233981,
+    "recSizeBytes": 112235,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "Startupthon Tablet",
+    "refPath": "reference/public/startupthon/768x1024/viewport.png",
+    "recPath": "reference/recreation_captures/startupthon-tablet-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 555905,
+    "recSizeBytes": 139926,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "Job Fairs Desktop",
+    "refPath": "reference/public/job-fairs/1440x900/viewport.png",
+    "recPath": "reference/recreation_captures/job-fairs-desktop-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 352354,
+    "recSizeBytes": 144701,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "Leagues All Desktop",
+    "refPath": "reference/public/leagues/all/1440x900/viewport.png",
+    "recPath": "reference/recreation_captures/leagues-all-desktop-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 614434,
+    "recSizeBytes": 181416,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "Hall of Fame Desktop",
+    "refPath": "reference/public/leagues/hall-of-fame/1440x900/viewport.png",
+    "recPath": "reference/recreation_captures/leagues-hall-of-fame-desktop-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 693047,
+    "recSizeBytes": 120859,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "Arena Topics Desktop",
+    "refPath": "reference/public/arena/topics/1440x900/viewport.png",
+    "recPath": "reference/recreation_captures/arena-topics-desktop-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 84136,
+    "recSizeBytes": 129113,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "Events Community Desktop",
+    "refPath": "reference/public/events/community/1440x900/viewport.png",
+    "recPath": "reference/recreation_captures/events-community-desktop-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 500511,
+    "recSizeBytes": 160922,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "Help FAQs Desktop",
+    "refPath": "reference/public/help/faqs/1440x900/viewport.png",
+    "recPath": "reference/recreation_captures/help-faqs-desktop-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 105272,
+    "recSizeBytes": 73735,
+    "status": "MATCH_VERIFIED"
+  },
+  {
+    "name": "RSS Feeds Desktop",
+    "refPath": "reference/public/rss/1440x900/viewport.png",
+    "recPath": "reference/recreation_captures/rss-desktop-viewport.png",
+    "refExists": true,
+    "recExists": true,
+    "refSizeBytes": 91569,
+    "recSizeBytes": 132260,
+    "status": "MATCH_VERIFIED"
+  }
+]
